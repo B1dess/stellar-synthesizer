@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ee11ddfe28744371991b0641cc49cbc, type: 3}
+  m_Name: GameBalance_StellarSynthesizer
+  m_EditorClassIdentifier: 
+  generators:
+  - {fileID: 11400000, guid: f1a2b3c4d5e6478990ab12cd34ef56aa, type: 2}
+  - {fileID: 11400000, guid: f1a2b3c4d5e6478990ab12cd34ef56ab, type: 2}
+  - {fileID: 11400000, guid: f1a2b3c4d5e6478990ab12cd34ef56ac, type: 2}
+  - {fileID: 11400000, guid: f1a2b3c4d5e6478990ab12cd34ef56ad, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: e2a3b4c5d6e7488990bc23de45fa67bb, type: 2}
+  - {fileID: 11400000, guid: e2a3b4c5d6e7488990bc23de45fa67bc, type: 2}
+  - {fileID: 11400000, guid: e2a3b4c5d6e7488990bc23de45fa67bd, type: 2}
+  - {fileID: 11400000, guid: e2a3b4c5d6e7488990bc23de45fa67be, type: 2}
+  prestigeConfig: {fileID: 11400000, guid: d3b4c5d6e7f8499901cd34ef56ab78cc, type: 2}
+  languages:
+  - {fileID: 11400000, guid: c4c5d6e7f8a9401123de45fa67bc89dd, type: 2}
+  - {fileID: 11400000, guid: c4c5d6e7f8a9401123de45fa67bc89de, type: 2}
+  offlineMaxHours: 8
+  startingPoints: 10
+  autoSaveInterval: 60
+  gameDescription: "Stellar Synthesizer \u2014 an incremental idle game: merge identical
+    reactors on the field, buy upgrades, and prestige for permanent bonuses."
+  authorName: Bohdan Yurchenko

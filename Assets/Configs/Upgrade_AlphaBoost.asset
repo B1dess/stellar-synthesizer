@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddb1fa6d798394908813b8775de177f0, type: 3}
+  m_Name: Upgrade_AlphaBoost
+  m_EditorClassIdentifier: 
+  id: upg_alpha_boost
+  displayName: "\u03B1-Core Amplifier"
+  description: Doubles income from all \u03B1-Reactors.
+  icon: {fileID: 21300000, guid: 6ff24a415cb08774491e33ce23403b1f, type: 3}
+  cost: 2000
+  effectType: 1
+  targetGeneratorId: reactor_alpha
+  effectValue: 2

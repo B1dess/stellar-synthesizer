@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0ede6d87e9eb4b5da9d3f5a49cbaf9d, type: 3}
+  m_Name: Localization_EN
+  m_EditorClassIdentifier: 
+  languageCode: en
+  languageDisplayName: English
+  entries:
+  - key: tab_generators
+    value: Generators
+  - key: tab_upgrades
+    value: Upgrades
+  - key: tab_prestige
+    value: Prestige
+  - key: tab_stats
+    value: Stats
+  - key: tab_settings
+    value: Settings
+  - key: tab_about
+    value: About
+  - key: btn_save
+    value: Save
+  - key: btn_load
+    value: Load
+  - key: currency_name
+    value: Stardust
+  - key: offline_title
+    value: Welcome back
+  - key: prestige_panel_title
+    value: Experiment Reset
+  - key: stat_points
+    value: 'Points: {0}'
+  - key: stat_total_earned
+    value: 'Total Earned: {0}'
+  - key: stat_income
+    value: 'Income/sec: {0}'
+  - key: stat_generators_bought
+    value: 'Generators Bought: {0}'
+  - key: stat_merges
+    value: 'Merges: {0}'
+  - key: stat_upgrades_bought
+    value: 'Upgrades Bought: {0}'
+  - key: stat_prestiges
+    value: 'Prestiges: {0}'
+  - key: stat_play_time
+    value: 'Play Time: {0}'
+  - key: time_hms
+    value: '{0}h {1}m {2}s'
+  - key: time_ms
+    value: '{0}m {1}s'
+  - key: prestige_description
+    value: Reset your progress to earn a permanent income bonus.
+  - key: prestige_current_bonus
+    value: 'Current bonus: x{0}'
+  - key: prestige_next_bonus
+    value: 'After prestige: x{0}'
+  - key: prestige_requirement
+    value: 'Next prestige: earn {0} since last prestige (now {1} / {2})'
+  - key: prestige_count
+    value: 'Prestiges: {0}'
+  - key: per_second
+    value: '{0}/s'
+  - key: locked
+    value: Locked
+  - key: level_prefix
+    value: Lv.{0}
+  - key: offline_message
+    value: 'Welcome back!
+
+      You were away for {0}
+
+      and earned {1} points.'
+  - key: format_normal
+    value: Normal (1.23K)
+  - key: format_scientific
+    value: Scientific (1.23E+03)
+  - key: upgrade_bought
+    value: Bought
+  - key: btn_ok
+    value: OK
+  - key: btn_prestige
+    value: Prestige
+  - key: btn_save_and_quit
+    value: Save and Quit
+  - key: btn_reset_progress
+    value: Reset Progress ({0})
+  - key: about_author
+    value: 'Author: {0}'
+  - key: gen_reactor_alpha_name
+    value: "\u03B1-Reactor"
+  - key: gen_reactor_beta_name
+    value: "\u03B2-Reactor"
+  - key: gen_reactor_gamma_name
+    value: "\u03B3-Reactor"
+  - key: gen_reactor_delta_name
+    value: "\u03B4-Reactor"
+  - key: gen_reactor_beta_unlock
+    value: Earn 500 total Stardust to unlock
+  - key: gen_reactor_gamma_unlock
+    value: "Merge \u03B1-Reactor to level 3+ to unlock"
+  - key: gen_reactor_delta_unlock
+    value: Earn 100,000 total Stardust to unlock
+  - key: upg_alpha_boost_name
+    value: "\u03B1-Core Amplifier"
+  - key: upg_alpha_boost_desc
+    value: "Doubles income from all \u03B1-Reactors."
+  - key: upg_beta_cascade_name
+    value: "\u03B2-Cascade Matrix"
+  - key: upg_beta_cascade_desc
+    value: "Doubles income from all \u03B2-Reactors."
+  - key: upg_field_resonance_name
+    value: Field Resonance
+  - key: upg_field_resonance_desc
+    value: All reactors produce +50% more Stardust.
+  - key: upg_offline_night_name
+    value: Night Harvest Collectors
+  - key: upg_offline_night_desc
+    value: Increases offline Stardust gains by +50%.
+  - key: about_description
+    value: "Stellar Synthesizer \u2014 an incremental idle game: merge identical
+      reactors on the field, buy upgrades, and prestige for permanent bonuses."
